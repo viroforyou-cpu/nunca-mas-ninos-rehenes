@@ -1,0 +1,16 @@
+# Dependencias (por si se agrega alguna herramienta de build)
+node_modules/
+
+# Vercel CLI: vínculo local con el proyecto
+.vercel/
+
+# Estado local de herramientas de trabajo / IA
+.freebuff/
+.pandacode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Registros
+*.log

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>La organización — Nunca más niños rehenes</title>
+<meta name="description" content="Somos una comunidad de personas afectadas por falsas denuncias en Argentina: qué buscamos, qué no hacemos y cómo participar.">
+<meta name="theme-color" content="#08142b">
+<link rel="stylesheet" href="assets/estilos.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+/* Menú de pantalla chica. Sin JavaScript la navegación queda visible como antes. */
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav-principal');
+  if (!btn || !nav) return;
+  var texto = btn.querySelector('.menu-texto');
+  function cerrar() {
+    nav.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+    if (texto) texto.textContent = 'Menú';
+  }
+  btn.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (texto) texto.textContent = abierto ? 'Cerrar' : 'Menú';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a')) cerrar();
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.classList.contains('abierto')) return;
+    if (nav.contains(e.target) || btn.contains(e.target)) return;
+    cerrar();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('abierto')) { cerrar(); btn.focus(); }
+  });
+  var mq = matchMedia('(min-width: 62rem)');
+  var alCambiar = function (e) { if (e.matches) cerrar(); };
+  if (mq.addEventListener) mq.addEventListener('change', alCambiar); else mq.addListener(alCambiar);
+});
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca marca--logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+      <img src="assets/logo.png" alt="Nunca más niños rehenes" width="44" height="44">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="menu-ico" aria-hidden="true"></span><span class="menu-texto">Menú</span>
+    </button>
+    <nav class="navegacion" id="nav-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="organizacion.html" aria-current="page">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">Foro <span aria-hidden="true">↗</span></a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="nav-cta" href="contacto.html#voluntariado">Sumate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+  <h1>La organización</h1>
+  <p class="presentacion">Somos una comunidad. No un estudio jurídico.</p>
+
+  <section class="seccion" aria-labelledby="mision">
+    <h2 id="mision"><span class="emo" aria-hidden="true">🎯</span> Misión</h2>
+    <p class="destacado">Somos una comunidad de personas afectadas por falsas denuncias en Argentina. Compartimos información, acompañamos a quienes atraviesan esta situación y construimos colectivamente una voz que el sistema no puede ignorar.</p>
+    <p>No somos un estudio jurídico. No prometemos representación legal. Somos personas que decidieron no atravesar esto solos.</p>
+  </section>
+
+  <section class="seccion" aria-labelledby="buscamos">
+    <h2 id="buscamos"><span class="emo" aria-hidden="true">🧭</span> Qué buscamos</h2>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">🛡️</span> Que una denuncia sin sustento no arruine una vida</h3>
+        <p>Que el proceso tenga límites en el tiempo y en sus consecuencias, y que quien es acusado sin base pueda defenderse sin quedar destruido en el camino.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">👨‍👧</span> Que ningún padre ni madre pierda a sus hijos por una denuncia que no se probó</h3>
+        <p>Que un progenitor no quede años sin ver crecer a sus chicos por una acusación sin base, y que el vínculo familiar no se pague como precio adelantado de un proceso que todavía no dijo nada.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">📣</span> Que el abuso durante un procedimiento tenga respuesta</h3>
+        <p>Que quien ejerce la fuerza rinda cuentas de lo que hace y que la queja no termine archivada en el mismo lugar donde se originó.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">📊</span> Que los casos dejen datos</h3>
+        <p>Trabajamos con casos anonimizados para mostrar dónde se rompe el sistema y qué se puede cambiar sin exponer a nadie.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="seccion" aria-labelledby="participar">
+    <h2 id="participar"><span class="emo" aria-hidden="true">🙋</span> Cómo participar</h2>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">💬</span> Sumate a la comunidad de WhatsApp</h3>
+        <p>Compartí tu experiencia, hacé preguntas y acompañá a otros que atraviesan una situación parecida.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">🔗</span> Compartí los recursos de este sitio</h3>
+        <p>Especialmente la guía de los primeros 7 pasos para quien acaba de ser acusado.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">🕵️</span> Compartí tu caso de forma anónima</h3>
+        <p>Si querés que tu historia forme parte del conocimiento colectivo, escribinos. Nunca publicamos datos que permitan reconocerte.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="seccion" aria-labelledby="transparencia">
+    <h2 id="transparencia"><span class="emo" aria-hidden="true">📋</span> Transparencia</h2>
+    <div class="aviso">
+      <h3><span class="emo" aria-hidden="true">⚠️</span> Qué somos y qué no somos</h3>
+      <p>Nunca más niños rehenes no brinda asesoramiento legal. No tiene abogados en su equipo. No está registrada como asociación civil. No tiene convenios con el Estado ni con instituciones privadas. Somos voluntarios comprometidos con visibilizar una injusticia sistémica.</p>
+    </div>
+    <p>Este sitio no usa rastreadores ni recolecta datos personales. La información que usted deja en el correo o en WhatsApp se usa solo para responder su consulta.</p>
+    <div class="acciones">
+      <a class="boton" href="contacto.html">Contacto</a>
+      <a class="boton boton-2" href="que-hacemos.html">Qué hacemos</a>
+    </div>
+  </section>
+</main>
+
+<a class="boton orientacion-fija" href="contacto.html#orientacion">¿Necesitás orientación?</a>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie-col">
+      <a class="pie-logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+        <img src="assets/logo.png" alt="Nunca más niños rehenes" width="88" height="88" loading="lazy">
+      </a>
+      <ul>
+        <li>Proyecto independiente y sin fines de lucro</li>
+        <li>WhatsApp: <a href="https://wa.me/5491162087668">+54 911 6208-7668</a></li>
+        <li>Correo: <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="pie-col">
+      <h2><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+      <p>No recolectamos datos personales, no usamos cookies de seguimiento y no hay rastreadores de terceros. No contamos los clics ni las visitas.</p>
+      <ul>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

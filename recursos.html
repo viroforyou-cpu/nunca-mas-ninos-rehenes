@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Recursos — Nunca más niños rehenes</title>
+<meta name="description" content="¿Qué hacer si te acusaron falsamente? Los primeros 7 pasos y RADAR-NGO, la herramienta de análisis de tu causa.">
+<meta name="theme-color" content="#08142b">
+<link rel="stylesheet" href="assets/estilos.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+/* Menú de pantalla chica. Sin JavaScript la navegación queda visible como antes. */
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav-principal');
+  if (!btn || !nav) return;
+  var texto = btn.querySelector('.menu-texto');
+  function cerrar() {
+    nav.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+    if (texto) texto.textContent = 'Menú';
+  }
+  btn.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (texto) texto.textContent = abierto ? 'Cerrar' : 'Menú';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a')) cerrar();
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.classList.contains('abierto')) return;
+    if (nav.contains(e.target) || btn.contains(e.target)) return;
+    cerrar();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('abierto')) { cerrar(); btn.focus(); }
+  });
+  var mq = matchMedia('(min-width: 62rem)');
+  var alCambiar = function (e) { if (e.matches) cerrar(); };
+  if (mq.addEventListener) mq.addEventListener('change', alCambiar); else mq.addListener(alCambiar);
+});
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca marca--logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+      <img src="assets/logo.png" alt="Nunca más niños rehenes" width="44" height="44">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="menu-ico" aria-hidden="true"></span><span class="menu-texto">Menú</span>
+    </button>
+    <nav class="navegacion" id="nav-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="organizacion.html">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="recursos.html" aria-current="page">Recursos</a></li>
+        <li><a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">Foro <span aria-hidden="true">↗</span></a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="nav-cta" href="contacto.html#voluntariado">Sumate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+  <h1>¿Qué hacer si te acusaron falsamente?</h1>
+  <p class="presentacion">Información práctica. Lenguaje claro. Sin tecnicismos.</p>
+
+  <section class="seccion seccion--doble" id="primeros-pasos" aria-labelledby="primeros-pasos-t">
+    <h2 id="primeros-pasos-t"><span class="emo" aria-hidden="true">🧭</span> Los primeros 7 pasos</h2>
+    <div class="aviso">
+      <p>Esta guía es orientación general. No reemplaza el asesoramiento de un abogado penalista. Tu primera prioridad es conseguir representación legal.</p>
+    </div>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">1️⃣</span> No declarés sin un abogado presente</h3>
+        <p>Si la policía o un fiscal te cita a declarar, tenés derecho a negarte hasta tener representación legal. Todo lo que digas puede ser usado en tu contra. El silencio no es culpa.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">2️⃣</span> Guardá todas las comunicaciones y evidencias</h3>
+        <p>Capturas de pantalla, mensajes, emails, registros de llamadas. Guardá copias en más de un lugar. Lo que hoy parece irrelevante puede ser determinante más adelante.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">3️⃣</span> No borrés nada de tus redes sociales ni teléfono</h3>
+        <p>Aunque algo te parezca comprometedor, borrarlo puede interpretarse como destrucción de evidencia. Consultá primero con un abogado antes de eliminar cualquier cosa.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">4️⃣</span> Buscá un abogado penalista — no uno de familia</h3>
+        <p>Si hay hijos involucrados, necesitás dos abogados: uno penalista para la causa penal y uno de familia para la custodia. Son procesos distintos que requieren especialistas distintos.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">5️⃣</span> Informá a personas de confianza</h3>
+        <p>El aislamiento agrava todo. Contale a familiares o amigos cercanos lo que está pasando. No estás obligado/a a probarte ante nadie, pero tener red de apoyo es fundamental.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">6️⃣</span> Solicitá acceso al expediente</h3>
+        <p>Tenés derecho a conocer los cargos en tu contra y la evidencia presentada. Tu abogado puede solicitar acceso al expediente. Exigí ese acceso desde el primer momento.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">7️⃣</span> Contactate con nuestra comunidad</h3>
+        <p>No tenés que entender todo solo/a. En nuestra <a href="https://wa.me/5491162087668">comunidad de WhatsApp</a> hay personas que atravesaron situaciones similares y pueden orientarte sobre qué preguntas hacerle a tu abogado y cómo moverse en el sistema.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="seccion seccion--doble" id="radar" aria-labelledby="radar-t">
+    <p class="cejo">Herramienta de análisis — Comunidad Nunca más niños rehenes</p>
+    <h2 id="radar-t">RADAR-NGO</h2>
+    <p class="sigla">Registro Automatizado de Derechos, Alertas y Reclamos</p>
+
+    <p>Una de las mayores dificultades de quienes enfrentan una falsa denuncia es llegar a la consulta con un abogado sin saber cómo organizar la información de su caso. El expediente penal puede contener cientos de páginas, testimonios contradictorios, perícias, comunicaciones y documentos legales difíciles de interpretar.</p>
+    <p>RADAR-NGO es una herramienta de Inteligencia Artificial desarrollada específicamente para el contexto jurídico argentino que analiza los documentos de tu causa y produce un informe estructurado en español, identificando controversias y puntos de defensa antes de que intervenga un profesional.</p>
+
+    <p class="subtitulo">Cómo funciona</p>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">1️⃣</span> Ingreso y clasificación del caso</h3>
+        <p>Los documentos de tu causa —denuncia, expediente, comunicaciones, perícias— se ingresan al sistema. El primer agente clasifica el tipo de caso y organiza la información.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">2️⃣</span> Análisis legal automatizado</h3>
+        <p>El sistema analiza la causa contra el marco jurídico argentino y los estándares de la Convención Americana sobre Derechos Humanos, identificando posibles violaciones al debido proceso y la presunción de inocencia.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">3️⃣</span> Detección de controversias</h3>
+        <p>Se detectan contradicciones internas en la acusación, inconsistencias en los testimonios y puntos débiles en la evidencia presentada — información crítica para la estrategia de defensa.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">4️⃣</span> Informe estructurado con revisión humana</h3>
+        <p>El análisis se entrega como un informe en español, revisado por un miembro de la comunidad antes de llegar al usuario. Este documento te permite llegar a la consulta legal con la información organizada y los puntos clave identificados.</p>
+      </li>
+    </ul>
+
+    <div class="aviso">
+      <h3><span class="emo" aria-hidden="true">⚠️</span> Importante</h3>
+      <p>RADAR-NGO es una herramienta de organización y análisis preliminar. No constituye asesoramiento legal profesional y no reemplaza la consulta con un abogado penalista. Su función es ayudarte a llegar mejor preparado/a a esa consulta.</p>
+    </div>
+
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/5491162087668?text=Quiero%20solicitar%20un%20an%C3%A1lisis%20de%20mi%20caso%20con%20RADAR-NGO"><span class="emo" aria-hidden="true">📄</span> Solicitar análisis de mi caso</a>
+      <a class="boton boton-2" href="contacto.html#orientacion">Más información</a>
+    </div>
+  </section>
+</main>
+
+<a class="boton orientacion-fija" href="contacto.html#orientacion"><span class="emo" aria-hidden="true">💬</span> ¿Necesitás orientación?</a>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie-col">
+      <a class="pie-logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+        <img src="assets/logo.png" alt="Nunca más niños rehenes" width="88" height="88" loading="lazy">
+      </a>
+      <ul>
+        <li>Proyecto independiente y sin fines de lucro</li>
+        <li>WhatsApp: <a href="https://wa.me/5491162087668">+54 911 6208-7668</a></li>
+        <li>Correo: <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="pie-col">
+      <h2><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+      <p>No recolectamos datos personales, no usamos cookies de seguimiento y no hay rastreadores de terceros. No contamos los clics ni las visitas.</p>
+      <ul>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

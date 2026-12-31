@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Inicio — Nunca más niños rehenes</title>
+<meta name="description" content="Comunidad de personas afectadas por falsas denuncias en Argentina. Entendé el mecanismo. Conocé tus derechos.">
+<meta name="theme-color" content="#08142b">
+<link rel="stylesheet" href="assets/estilos.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+/* Menú de pantalla chica. Sin JavaScript la navegación queda visible como antes. */
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav-principal');
+  if (!btn || !nav) return;
+  var texto = btn.querySelector('.menu-texto');
+  function cerrar() {
+    nav.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+    if (texto) texto.textContent = 'Menú';
+  }
+  btn.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (texto) texto.textContent = abierto ? 'Cerrar' : 'Menú';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a')) cerrar();
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.classList.contains('abierto')) return;
+    if (nav.contains(e.target) || btn.contains(e.target)) return;
+    cerrar();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('abierto')) { cerrar(); btn.focus(); }
+  });
+  var mq = matchMedia('(min-width: 62rem)');
+  var alCambiar = function (e) { if (e.matches) cerrar(); };
+  if (mq.addEventListener) mq.addEventListener('change', alCambiar); else mq.addListener(alCambiar);
+});
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca marca--logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+      <img src="assets/logo.png" alt="Nunca más niños rehenes" width="44" height="44">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="menu-ico" aria-hidden="true"></span><span class="menu-texto">Menú</span>
+    </button>
+    <nav class="navegacion" id="nav-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="organizacion.html">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">Foro <span aria-hidden="true">↗</span></a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="nav-cta" href="contacto.html#voluntariado">Sumate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+
+  <div class="portada">
+    <div>
+      <h1 class="animar animar-1">Una denuncia falsa puede destruir tu vida antes de que empiece el juicio</h1>
+      <p class="presentacion animar animar-2">Somos una comunidad de personas afectadas por falsas denuncias en Argentina. Entendé el mecanismo, conocé tus derechos y no atravesés esto solo: compartimos información, acompañamos a quienes atraviesan esta situación y damos visibilidad a una problemática que el sistema prefiere ignorar.</p>
+      <div class="acciones animar animar-3">
+        <a class="boton" href="https://wa.me/5491162087668"><span class="emo" aria-hidden="true">💬</span> Escribinos por WhatsApp</a>
+        <a class="boton boton-2" href="contacto.html#voluntariado"><span class="emo" aria-hidden="true">🙋</span> Sumate a la comunidad</a>
+      </div>
+    </div>
+
+    <nav class="indice animar animar-4" aria-label="Contenidos del sitio">
+      <p class="indice-titulo">Contenidos</p>
+      <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="organizacion.html">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos, casos y recursos</a></li>
+        <li><a href="recursos.html">Recursos: qué hacer si te acusaron falsamente</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+      </ol>
+      <p class="indice-nota">Este sitio no recibe denuncias ni funciona como línea de urgencia.</p>
+    </nav>
+  </div>
+
+  <section class="seccion" aria-labelledby="problema">
+    <h2 id="problema"><span class="emo" aria-hidden="true">⚖️</span> El problema</h2>
+    <p class="destacado">Una denuncia presentada sin sustento real puede terminar en una instrucción, un procesamiento o una prisión preventiva que dura años. Del otro lado, el uso desproporcionado de la fuerza o la arbitrariedad durante un procedimiento policial tampoco suele encontrar respuesta. Las dos cosas se cruzan: el mismo expediente puede mostrar a una persona perseguida sin motivo y a otra que actuó sin límites y nunca rindió cuentas.</p>
+    <div class="nota">
+      <span class="nota-titulo">Nota técnica</span>
+      <p>Garantías involucradas: <strong>artículos 18 y 19 de la Constitución Nacional</strong> (debido proceso e intimidad) y <strong>artículo 8 de la Convención Americana sobre Derechos Humanos</strong> (garantías judiciales), con jerarquía constitucional según el artículo 75 inciso 22 de la Constitución Nacional. La protección de los datos personales se rige por la <strong>Ley 25.326</strong>.</p>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="mecanismo">
+    <h2 id="mecanismo"><span class="emo" aria-hidden="true">⚙️</span> Cómo funciona el mecanismo</h2>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">1️⃣</span> Se presenta la denuncia</h3>
+        <p>En Argentina cualquier persona puede presentar una denuncia penal. El sistema está diseñado para actuar de inmediato y no se requiere evidencia para comenzar el proceso.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">2️⃣</span> Se abre la causa penal</h3>
+        <p>Quien la presenta sabe que el imputado enfrentará consecuencias inmediatas —restricciones de contacto, prisión preventiva, exposición pública— antes de que se analice una sola prueba.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">3️⃣</span> Se dicta restricción de contacto</h3>
+        <p>Las medidas cautelares se mantienen activas durante años, sin condena y sin prueba en contra.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">4️⃣</span> La justicia de familia queda paralizada</h3>
+        <p>Si la denuncia involucra el contacto con hijos, la justicia de familia no puede resolver la custodia hasta que el proceso penal concluya.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">5️⃣</span> Pasan los años</h3>
+        <p>Cuando el proceso termina —frecuentemente con sobreseimiento o absolución—, el vínculo familiar ya está destruido. No es un fallo del sistema: es el sistema.</p>
+      </li>
+    </ul>
+    <div class="nota">
+      <span class="nota-titulo">Nota técnica</span>
+      <p>La presunción de inocencia y el debido proceso no son beneficios: son derechos garantizados por el <strong>artículo 18 de la Constitución Nacional</strong> y por el <strong>artículo 8 de la Convención Americana sobre Derechos Humanos</strong>.</p>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="familias">
+    <h2 id="familias"><span class="emo" aria-hidden="true">👨‍👧</span> La familia paga el precio</h2>
+    <p class="destacado">Una denuncia sin sustento puede separar a un padre o a una madre de sus hijos durante años. Antes de que exista una sentencia que diga algo, la prisión preventiva, la prohibición de acercarse o la suspensión del régimen de contacto dejan a los chicos sin verlo: la infancia no espera el final del expediente.</p>
+    <p>Cuando el proceso termina —o se archiva, o prescribe—, el vínculo ya no se recupera con una resolución. Los chicos crecieron sin ese padre o sin esa madre presente. Por eso decimos que una acusación sin base no arruina solo una vida: arruina una familia entera.</p>
+    <div class="nota">
+      <span class="nota-titulo">Nota técnica</span>
+      <p><strong>Artículo 9 de la Convención sobre los Derechos del Niño</strong> (Ley 23.849): el niño no debe ser separado de sus progenitores salvo cuando la separación es necesaria en su interés superior, y tiene derecho a mantener contacto con ambos cuando eso ocurre, con jerarquía constitucional según el <strong>artículo 75 inciso 22</strong> de la Constitución Nacional. La prisión preventiva no es una pena: se justifica en la presunción de inocencia (<strong>artículo 18 de la Constitución Nacional</strong>) y sus efectos sobre los hijos no deberían ser más gravosos que los que una sentencia todavía no produjo.</p>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="hacemos">
+    <h2 id="hacemos"><span class="emo" aria-hidden="true">🛠️</span> Qué hacemos —y qué no hacemos</h2>
+    <p class="destacado">Somos una comunidad. No un estudio jurídico. No tenemos abogados de planta, no garantizamos resultados legales y no somos una asociación civil registrada.</p>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">🤝</span> Acompañamiento</h3>
+        <p>Compartimos información verificada sobre el mecanismo de las falsas denuncias y acompañamos a personas en crisis, para que nadie tenga que atravesar esto solo.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">🔍</span> Investigación</h3>
+        <p>Recolección y análisis de casos anonimizados para mostrar qué patrones se repiten en procedimientos y resoluciones.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">📢</span> Incidencia</h3>
+        <p>Usamos las redes sociales para dar visibilidad a una problemática que el sistema prefiere ignorar, y construimos un espacio donde se comparte lo aprendido.</p>
+      </li>
+    </ul>
+    <div class="aviso">
+      <h3><span class="emo" aria-hidden="true">⚠️</span> Lo que no hacemos</h3>
+      <p>No brindamos asesoramiento legal ni representación. Si necesitás representación legal, debés contactar a un abogado penalista: podemos orientarte sobre qué tipo de profesional buscar y qué preguntas hacerle.</p>
+    </div>
+    <p><a href="que-hacemos.html">Ver cómo trabajamos los casos</a></p>
+    <p><a href="recursos.html#radar">Conocé RADAR-NGO</a>: la herramienta que ordena los documentos de tu causa y te permite llegar a la consulta con el abogado con los puntos clave identificados.</p>
+  </section>
+
+  <section class="seccion" aria-labelledby="casos">
+    <h2 id="casos"><span class="emo" aria-hidden="true">📁</span> Qué situaciones abordamos</h2>
+    <ul class="lista-editorial">
+      <li>
+        <h3><span class="emo" aria-hidden="true">👨‍👧</span> Falsas denuncias vinculadas a la custodia de hijos</h3>
+        <p>Cuando una denuncia penal falsa se usa para separar a un padre o una madre de sus hijos. El proceso penal bloquea la justicia de familia durante años, sin que haya condena ni evidencia.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">🏢</span> Falsas denuncias sin hijos involucrados</h3>
+        <p>Acusaciones penales falsas en contextos laborales, relacionales o personales. La detención preventiva sin pruebas destruye carreras y vidas antes de cualquier condena.</p>
+      </li>
+      <li>
+        <h3><span class="emo" aria-hidden="true">🚔</span> Violencia institucional de la policía y la justicia</h3>
+        <p>Cuando son los propios agentes del sistema —policías, fiscales, jueces— quienes actúan con arbitrariedad, persecución o corrupción como instrumento de daño.</p>
+      </li>
+    </ul>
+    <div class="nota">
+      <span class="nota-titulo">Nota técnica</span>
+      <p>Publicamos solo casos anonimizados: los hechos, lo que se hizo y lo que se aprendió, sin nombres, documentos, domicilios ni números de expediente. La regla de anonimización es previa a cualquier publicación y responde a la <strong>Ley 25.326</strong> de Protección de Datos Personales.</p>
+    </div>
+  </section>
+
+  <section class="cierre" aria-labelledby="sumate">
+    <div>
+      <h2 id="sumate"><span class="emo" aria-hidden="true">🙋</span> Sumate a la comunidad</h2>
+      <p>No tenés que entenderlo solo/a. Sumate a la comunidad de WhatsApp para compartir tu experiencia, hacer preguntas y acompañar a otros, o ayudá a difundir los recursos de este sitio.</p>
+    </div>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/5491162087668"><span class="emo" aria-hidden="true">💬</span> Unirme a la comunidad</a>
+      <a class="boton boton-2" href="contacto.html#orientacion">Pedir orientación</a>
+    </div>
+  </section>
+
+</main>
+
+<a class="boton orientacion-fija" href="contacto.html#orientacion"><span class="emo" aria-hidden="true">💬</span> ¿Necesitás orientación?</a>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie-col">
+      <a class="pie-logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+        <img src="assets/logo.png" alt="Nunca más niños rehenes" width="88" height="88" loading="lazy">
+      </a>
+      <ul>
+        <li>Proyecto independiente y sin fines de lucro</li>
+        <li>WhatsApp: <a href="https://wa.me/5491162087668">+54 911 6208-7668</a></li>
+        <li>Correo: <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="pie-col">
+      <h2><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+      <p>No recolectamos datos personales, no usamos cookies de seguimiento y no hay rastreadores de terceros. No contamos los clics ni las visitas.</p>
+      <ul>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

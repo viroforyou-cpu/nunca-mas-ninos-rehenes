@@ -1,0 +1,6 @@
+.git/
+docs/
+PRODUCT.md
+.pandacode/
+.freebuff/
+deploy-vercel.sh

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Contacto — Nunca más niños rehenes</title>
+<meta name="description" content="Cómo comunicarse con la comunidad Nunca más niños rehenes: correo y WhatsApp, sin formulario y sin recolección de datos.">
+<meta name="theme-color" content="#08142b">
+<link rel="stylesheet" href="assets/estilos.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+/* Menú de pantalla chica. Sin JavaScript la navegación queda visible como antes. */
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav-principal');
+  if (!btn || !nav) return;
+  var texto = btn.querySelector('.menu-texto');
+  function cerrar() {
+    nav.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+    if (texto) texto.textContent = 'Menú';
+  }
+  btn.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (texto) texto.textContent = abierto ? 'Cerrar' : 'Menú';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a')) cerrar();
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.classList.contains('abierto')) return;
+    if (nav.contains(e.target) || btn.contains(e.target)) return;
+    cerrar();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('abierto')) { cerrar(); btn.focus(); }
+  });
+  var mq = matchMedia('(min-width: 62rem)');
+  var alCambiar = function (e) { if (e.matches) cerrar(); };
+  if (mq.addEventListener) mq.addEventListener('change', alCambiar); else mq.addListener(alCambiar);
+});
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca marca--logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+      <img src="assets/logo.png" alt="Nunca más niños rehenes" width="44" height="44">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="menu-ico" aria-hidden="true"></span><span class="menu-texto">Menú</span>
+    </button>
+    <nav class="navegacion" id="nav-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="organizacion.html">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">Foro <span aria-hidden="true">↗</span></a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <li><a class="nav-cta" href="#voluntariado">Sumate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+  <h1>Contacto</h1>
+  <p class="presentacion">No hay formulario: elegís el canal y escribís directo. No guardamos lo que mandás.</p>
+
+  <section class="seccion seccion--doble" id="orientacion" aria-labelledby="orientacion-t">
+    <h2 id="orientacion-t"><span class="emo" aria-hidden="true">💬</span> ¿Necesitás orientación?</h2>
+    <p class="destacado">Contanos en pocas líneas qué te pasa y en qué etapa estás.</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/5491162087668"><span class="emo" aria-hidden="true">💬</span> Abrir WhatsApp: +54 911 6208-7668</a>
+      <a class="boton boton-2" href="mailto:azulaemilise@gmail.com?subject=Consulta%20de%20orientaci%C3%B3n"><span class="emo" aria-hidden="true">✉️</span> Escribir por correo</a>
+    </div>
+    <p class="destacado">También podés escribirnos a <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a>.</p>
+    <div class="nota">
+      <span class="nota-titulo">Nota técnica</span>
+      <p>No hay formulario porque todo formulario envía los datos de quien escribe a un servicio tercero. Con correo y WhatsApp, la conversación queda en la cuenta de la organización y no pasa por un intermediario (<strong>Ley 25.326</strong>).</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="voluntariado" aria-labelledby="voluntariado-t">
+    <h2 id="voluntariado-t"><span class="emo" aria-hidden="true">🙋</span> Sumate a la comunidad</h2>
+    <p class="destacado">Sumate a nuestro grupo de WhatsApp. Es un espacio de acompañamiento, información y apoyo mutuo. No se reciben aportes en línea a través de este sitio.</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/5491162087668"><span class="emo" aria-hidden="true">💬</span> Unirme a la comunidad</a>
+      <a class="boton boton-2" href="mailto:azulaemilise@gmail.com?subject=Quiero%20sumarme%20a%20la%20comunidad"><span class="emo" aria-hidden="true">🙋</span> Quiero sumarme por correo</a>
+    </div>
+    <p>Otras formas de apoyar: difundiendo el contenido, participando en el foro y con colaboraciones técnicas.</p>
+  </section>
+
+  <section class="seccion" aria-labelledby="privacidad-t">
+    <h2 id="privacidad-t"><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+    <p>Este sitio no usa cookies de seguimiento, no tiene rastreadores de terceros y no guarda lo que usted escribe. Lo que mande por correo o WhatsApp se usa únicamente para responder su consulta y no se comparte con terceros.</p>
+  </section>
+</main>
+
+<a class="boton orientacion-fija" href="#orientacion">¿Necesitás orientación?</a>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie-col">
+      <a class="pie-logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+        <img src="assets/logo.png" alt="Nunca más niños rehenes" width="88" height="88" loading="lazy">
+      </a>
+      <ul>
+        <li>Proyecto independiente y sin fines de lucro</li>
+        <li>WhatsApp: <a href="https://wa.me/5491162087668">+54 911 6208-7668</a></li>
+        <li>Correo: <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="pie-col">
+      <h2><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+      <p>No recolectamos datos personales, no usamos cookies de seguimiento y no hay rastreadores de terceros. No contamos los clics ni las visitas.</p>
+      <ul>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
