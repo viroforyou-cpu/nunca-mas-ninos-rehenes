@@ -1,0 +1,32 @@
+{
+  "name": "Nunca más niños rehenes",
+  "short_name": "Nunca más",
+  "description": "Comunidad argentina sobre falsas denuncias y violencia institucional: información, primeros pasos y acompañamiento por WhatsApp y correo.",
+  "lang": "es-AR",
+  "dir": "ltr",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08142b",
+  "theme_color": "#08142b",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

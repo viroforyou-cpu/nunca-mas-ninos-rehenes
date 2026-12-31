@@ -179,3 +179,13 @@ Notas que actualizan el registro anterior sin reescribirlo:
 - **Privacidad y clics:** el pie de las seis páginas ya no afirma que se cuenten los clics de correo y WhatsApp. Esa medición nunca se implementó y el sitio sigue sin scripts ni backend; el texto ahora dice «No contamos los clics ni las visitas». Si más adelante se quiere medir esos clics propios, hace falta un contador mínimo (función serverless con almacenamiento) y reabrir Q11.
 - **Resumen inicial actualizado:** el primer párrafo se corrigió para reflejar las seis páginas, la ausencia de la tarjeta de urgencias (911/Línea 144) y los datos de contacto ya cargados; el detalle histórico de cada decisión permanece más abajo.
 - **Convención de anclas (cierre del hallazgo 7):** en la propia página el enlace usa solo el hash (`#voluntariado`, `#orientacion`); entre páginas usa `pagina.html#ancla`. Por eso el CTA «Sumate» y el botón flotante de Contacto cambian el `href` respecto a las demás páginas: es intencional y evita recargar la página. La duplicación de cabecera, pie y script entre las seis páginas es el costo asumido de no usar build ni dependencias.
+
+### Pasada de compartir, buscadores e iconos (31 de diciembre de 2026, más tarde)
+
+Trabajo de lanzamiento posterior al deploy, sin cambiar contenido ni línea visual:
+
+- **Tarjeta social:** se crea `assets/og.jpg` (1200×630) desde `docs/og-template.html`, que replica paleta y tipografías y usa el logo existente. Las seis páginas ganan un bloque `canonical` + Open Graph + Twitter Card con URL absoluta al alias de producción. La generación queda automatizada en `docs/generar-og.py` (Chrome headless + Pillow); la tarjeta es un artefacto estático y no se agregan scripts ni imágenes de terceros en runtime.
+- **Iconos y manifest:** se derivan `favicon.ico`, `assets/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` y `apple-touch-icon.png` con `docs/generar-iconos.py` (Pillow), sobre el fondo `#08142b` y con el logo dentro de la zona segura de recorte. `site.webmanifest` usa `start_url` y rutas de iconos relativas para no romper si el sitio se sirve en un subdirectorio.
+- **Buscadores:** `robots.txt` (permite todo y apunta al sitemap) y `sitemap.xml` con las seis páginas y `lastmod` 2026-12-31.
+- **404 propia:** `404.html` replica cabecera, pie, menú y CTA flotante, con `noindex, follow` y accesos a Inicio, Recursos, Orientación y el resto de las secciones. En Vercel se sirve sola con estado 404; con el servidor local de Python hay que pedir `/404.html` para previsualizarla.
+- **URL base:** etiquetas canónicas/OG, sitemap y robots usan el dominio de Vercel. Un futuro dominio propio obliga a actualizar esas URLs; el cambio queda anotado en el README.

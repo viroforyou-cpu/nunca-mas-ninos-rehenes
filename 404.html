@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Página no encontrada — Nunca más niños rehenes</title>
+<meta name="description" content="La página que buscás no existe o se movió. Volvé al inicio, a los recursos o pedí orientación.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#08142b">
+<link rel="stylesheet" href="assets/estilos.css">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script>
+/* Menú de pantalla chica. Sin JavaScript la navegación queda visible como antes. */
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav-principal');
+  if (!btn || !nav) return;
+  var texto = btn.querySelector('.menu-texto');
+  function cerrar() {
+    nav.classList.remove('abierto');
+    btn.setAttribute('aria-expanded', 'false');
+    if (texto) texto.textContent = 'Menú';
+  }
+  btn.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    if (texto) texto.textContent = abierto ? 'Cerrar' : 'Menú';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a')) cerrar();
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.classList.contains('abierto')) return;
+    if (nav.contains(e.target) || btn.contains(e.target)) return;
+    cerrar();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('abierto')) { cerrar(); btn.focus(); }
+  });
+  var mq = matchMedia('(min-width: 62rem)');
+  var alCambiar = function (e) { if (e.matches) cerrar(); };
+  if (mq.addEventListener) mq.addEventListener('change', alCambiar); else mq.addListener(alCambiar);
+});
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca marca--logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+      <img src="assets/logo.png" alt="Nunca más niños rehenes" width="44" height="44">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="menu-ico" aria-hidden="true"></span><span class="menu-texto">Menú</span>
+    </button>
+    <nav class="navegacion" id="nav-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="organizacion.html">La organización</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">Foro <span aria-hidden="true">↗</span></a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="nav-cta" href="contacto.html#voluntariado">Sumate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="envoltura">
+  <h1>Página no encontrada</h1>
+  <p class="presentacion">El enlace que abriste no existe o la página se movió. No hace falta que reescribas la dirección: desde acá llegás a todo el sitio.</p>
+
+  <section class="seccion">
+    <h2 id="que-buscabas"><span class="emo" aria-hidden="true">🧭</span> ¿Qué querías hacer?</h2>
+    <div class="acciones">
+      <a class="boton" href="index.html"><span class="emo" aria-hidden="true">🏠</span> Volver al inicio</a>
+      <a class="boton boton-2" href="recursos.html"><span class="emo" aria-hidden="true">📋</span> Ver los primeros 7 pasos</a>
+      <a class="boton boton-2" href="contacto.html#orientacion"><span class="emo" aria-hidden="true">💬</span> Pedir orientación</a>
+    </div>
+    <p>También podés visitar <a href="organizacion.html">La organización</a>, <a href="que-hacemos.html">Qué hacemos</a>, <a href="actualidad.html">Actualidad</a> o el <a href="https://foro-falsa-denuncia-infancia.vercel.app/" target="_blank" rel="noopener">foro de la comunidad</a>.</p>
+    <div class="nota">
+      <span class="nota-titulo">Si llegaste por un enlace viejo</span>
+      <p>Puede que el enlace pertenezca a una versión anterior del sitio. El contenido vigente está en el <a href="index.html">inicio</a> y en <a href="recursos.html">Recursos</a>. Si el problema sigue, avisanos por <a href="https://wa.me/5491162087668">WhatsApp</a> o <a href="mailto:azulaemilise@gmail.com">correo</a>.</p>
+    </div>
+  </section>
+</main>
+
+<a class="boton orientacion-fija" href="contacto.html#orientacion">¿Necesitás orientación?</a>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie-col">
+      <a class="pie-logo" href="index.html" aria-label="Nunca más niños rehenes — Inicio">
+        <img src="assets/logo.png" alt="Nunca más niños rehenes" width="88" height="88" loading="lazy">
+      </a>
+      <ul>
+        <li>Proyecto independiente y sin fines de lucro</li>
+        <li>WhatsApp: <a href="https://wa.me/5491162087668">+54 911 6208-7668</a></li>
+        <li>Correo: <a href="mailto:azulaemilise@gmail.com">azulaemilise@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="pie-col">
+      <h2><span class="emo" aria-hidden="true">🔒</span> Privacidad</h2>
+      <p>No recolectamos datos personales, no usamos cookies de seguimiento y no hay rastreadores de terceros. No contamos los clics ni las visitas.</p>
+      <ul>
+        <li><a href="contacto.html">Contacto y voluntariado</a></li>
+        <li><a href="actualidad.html">Actualidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

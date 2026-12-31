@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Tarjeta OG — Nunca más niños rehenes</title>
+<style>
+  /* Tarjeta para Open Graph / WhatsApp (1200x630).
+     Se renderiza con Chrome headless a og.jpg. Usa la paleta y las
+     tipografías de assets/estilos.css para mantener la marca. */
+  :root {
+    --papel: #08142b;
+    --papel-alt: #0f1e40;
+    --tinta: #eaf0fa;
+    --texto-2: #93b4e6;
+    --acento: #3f83f8;
+    --ambar: #f2b84b;
+    --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia,
+      "Palatino Linotype", Palatino, "Nimbus Roman", "Liberation Serif", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+      "Nimbus Sans", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: var(--papel); }
+  .stage {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    color: var(--tinta);
+    font-family: var(--serif);
+    background:
+      radial-gradient(circle at 80% 38%, rgba(63, 131, 248, 0.34), rgba(63, 131, 248, 0) 46%),
+      radial-gradient(circle at 8% 96%, rgba(242, 184, 75, 0.12), rgba(242, 184, 75, 0) 42%),
+      linear-gradient(135deg, #071126 0%, #0a1838 48%, #0f1e40 100%);
+  }
+  /* Filete editorial superior */
+  .filete { position: absolute; top: 0; left: 0; right: 0; height: 5px;
+            background: linear-gradient(90deg, var(--ambar) 0%, var(--acento) 34%, rgba(63,131,248,0) 78%); }
+
+  .contenido {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 70px 64px 58px 76px;
+    display: flex;
+    flex-direction: column;
+  }
+  .eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    font-family: var(--sans);
+    font-size: 20px; font-weight: 700; letter-spacing: 0.24em;
+    color: var(--ambar);
+    text-transform: uppercase;
+  }
+  .eyebrow::before { content: ""; width: 16px; height: 16px; background: var(--ambar); border-radius: 3px; }
+
+  h1 {
+    margin-top: 26px;
+    font-size: 92px; line-height: 0.99; font-weight: 700;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  h1 .segunda { color: var(--ambar); }
+
+  .bajada {
+    margin-top: 26px;
+    max-width: 600px;
+    font-size: 28px; line-height: 1.42;
+    color: #c6d6f3;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .chip {
+    font-family: var(--sans); font-size: 19px; font-weight: 600;
+    color: #d7e3fa;
+    border: 1px solid rgba(147, 180, 230, 0.38);
+    background: rgba(15, 30, 64, 0.55);
+    border-radius: 999px; padding: 9px 18px;
+  }
+
+  .meta {
+    margin-top: auto;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 9px;
+    max-width: 680px;
+    border-top: 1px solid rgba(147, 180, 230, 0.28);
+    padding-top: 20px;
+  }
+  .dominio {
+    font-family: var(--sans); font-size: 27px; font-weight: 700;
+    color: var(--tinta); letter-spacing: -0.01em; white-space: nowrap;
+  }
+  .canales {
+    font-family: var(--sans); font-size: 19px; font-weight: 500;
+    color: var(--texto-2); white-space: nowrap;
+  }
+
+  .logo-zona {
+    position: absolute; z-index: 1;
+    right: 78px; top: 50%; transform: translateY(-50%);
+    width: 318px; height: 318px;
+    display: grid; place-items: center;
+  }
+  .logo-zona .resplandor {
+    position: absolute; inset: -40px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(63, 131, 248, 0.42) 0%, rgba(63, 131, 248, 0.12) 46%, transparent 68%);
+    filter: blur(6px);
+  }
+  .logo-zona .anillo {
+    position: absolute; inset: 6px; border-radius: 50%;
+    border: 2px solid rgba(242, 184, 75, 0.45);
+    box-shadow: 0 0 0 14px rgba(63, 131, 248, 0.10), 0 34px 90px rgba(0, 0, 0, 0.55);
+  }
+  .logo-zona img {
+    position: relative;
+    width: 300px; height: 300px;
+    filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="filete" aria-hidden="true"></div>
+    <div class="logo-zona" aria-hidden="true">
+      <div class="resplandor"></div>
+      <div class="anillo"></div>
+      <img src="../assets/logo.png" alt="">
+    </div>
+    <div class="contenido">
+      <p class="eyebrow">Comunidad · Argentina</p>
+      <h1>Nunca más<br><span class="segunda">niños rehenes</span></h1>
+      <p class="bajada">Falsas denuncias y violencia institucional: entendé el mecanismo y conocé los primeros pasos.</p>
+      <div class="chips" aria-hidden="true">
+        <span class="chip">Los primeros 7 pasos</span>
+        <span class="chip">RADAR-NGO</span>
+        <span class="chip">Acompañamiento</span>
+      </div>
+      <div class="meta">
+        <span class="dominio">nunca-mas-ninos-rehenes.vercel.app</span>
+        <span class="canales">WhatsApp · Correo · Sin formularios</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
