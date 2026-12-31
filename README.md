@@ -4,6 +4,10 @@ Sitio institucional estático de la comunidad **Nunca más niños rehenes** (Arg
 
 > El sitio no recibe denuncias ni funciona como línea de urgencia. La orientación se da por [WhatsApp](https://wa.me/5491162087668) y [correo](mailto:azulaemilise@gmail.com).
 
+🌐 **Sitio en vivo:** <https://nunca-mas-ninos-rehenes.vercel.app>
+
+Cada push a `main` se publica automáticamente en Vercel mediante GitHub Actions (ver [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
+
 ## Qué incluye
 
 Seis páginas HTML en español rioplatense:

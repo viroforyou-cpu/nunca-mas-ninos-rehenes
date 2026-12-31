@@ -14,3 +14,6 @@ Thumbs.db
 
 # Registros
 *.log
+
+# Variables de entorno locales (las de CI viven como secrets en GitHub)
+.env*

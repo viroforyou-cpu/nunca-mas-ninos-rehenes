@@ -1,0 +1,50 @@
+name: Deploy a Vercel
+
+# Producción: cada push a main despliega a la URL oficial.
+# Preview: cada pull request a main despliega una copia temporal.
+#
+# Secrets requeridos en el repositorio (Settings → Secrets and variables → Actions):
+#   VERCEL_TOKEN       token personal de Vercel
+#   VERCEL_ORG_ID      ID del workspace/equipo de Vercel
+#   VERCEL_PROJECT_ID  ID del proyecto de Vercel
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Si se empujan varios commits seguidos a la misma rama, se cancela el deploy anterior.
+concurrency:
+  group: vercel-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # En PR desde forks los secrets no están disponibles; se omite para no fallar.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Desplegar a producción (push a main)
+        if: github.event_name == 'push'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: npx --yes vercel@69.12.0 deploy --prod --yes
+
+      - name: Desplegar preview (pull request)
+        if: github.event_name == 'pull_request'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: npx --yes vercel@69.12.0 deploy --yes

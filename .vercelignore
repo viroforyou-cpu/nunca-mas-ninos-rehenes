@@ -4,3 +4,8 @@ PRODUCT.md
 .pandacode/
 .freebuff/
 deploy-vercel.sh
+
+# CI y configuración local que no debe publicarse dentro del sitio
+.github/
+.vercel/
+.env*
